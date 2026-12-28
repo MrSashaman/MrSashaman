@@ -9,7 +9,13 @@
 
 ---
 ## :basecamp: About Me
-:shipit: Dev, gamer and cool dude.
+:shipit: I'm an independent developer passionate about game development, open-source software and server infrastructure.
+
+I build games with Unity, develop applications and automation tools using C# and Python, and manage Linux servers.
+
+Currently exploring embedded systems and electronics with ESP32.
+
+🟢 Available for freelance projects.
 
 
 ---
